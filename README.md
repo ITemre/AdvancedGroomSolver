@@ -52,6 +52,12 @@ The lists are yours: add or remove names and run Set Up again, it keeps them. Al
 
 ### How it looks
 
+1. Open the character Blueprint and select the component **GroomSolver**.
+2. In the Details panel, under **Advanced Groom Solver > Look**, choose a **Preset**. It fills in the sliders below it.
+3. Change single sliders if you like.
+
+To change it while the game runs, for example when a storm comes up, call **Apply Preset** on the component.
+
 | Preset | For |
 | --- | --- |
 | Natural | Dialogue, cutscenes, close-ups: calm, close to the groomed style |
