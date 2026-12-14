@@ -26,7 +26,7 @@ breathing. This solver is built to prevent that at its source, instead of smooth
 - Keeps the hairstyle while running, jumping and turning
 - Set Up by right click: makes the guide hairs, the binding and the component. Your original groom is not changed
 - Check says in plain words what is missing, Remove takes everything off again
-- Three presets (Natural, Loose, Firm) and sliders for style, stiffness, swing, cohesion, air drag and grip
+- Five presets from firm to flying and sliders for style, stiffness, swing, cohesion, air drag and grip
 - Wind as one value, from a Blueprint or keyed in Sequencer
 - Clothes that are hidden while the game runs are left out until they are back
 - Characters far from the camera are solved less often
@@ -71,9 +71,11 @@ To change it while the game runs, for example when a storm comes up, call **Appl
 
 | Preset | For |
 | --- | --- |
-| Natural | Dialogue, cutscenes, close-ups: calm, close to the groomed style |
-| Loose | Wind and fast motion: flies and comes apart into strands |
 | Firm | Stiff, short or sprayed hair: barely leaves the style |
+| Natural | Dialogue, cutscenes, close-ups: calm, close to the groomed style |
+| Soft | Walking and talking: a little looser than Natural |
+| Loose | Wind and fast motion: flies and comes apart into strands |
+| Flying | Storm, falling, dramatic shots: flies furthest and settles slowest |
 
 | Slider | More of it means |
 | --- | --- |
