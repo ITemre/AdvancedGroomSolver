@@ -1,13 +1,24 @@
 # Advanced Groom Solver
 
-An Unreal Engine plugin that simulates long groom hair in real time. The hair lies on the clothes and the skin you see, and it goes back to
-its style after a fast motion instead of ending up in the face.
+An Unreal Engine plugin that simulates long groom hair in real time, made against flicker and shimmer. The hair lies calmly on the clothes
+and the skin you see, and it goes back to its style after a fast motion instead of ending up in the face.
 
 Works with grooms (strands), for example on MetaHumans: hair, ponytails, long beards. One right click sets a character up.
 
 ![The simulated guide hairs in the wind: the engine's two solvers and Advanced Groom Solver](media/AdvancedGroomSolver_Guides.jpg)
 
 **Coming to Fab.** Videos: [third person](media/AdvancedGroomSolver_ThirdPerson.mp4), [wind](media/AdvancedGroomSolver_Wind.mp4)
+
+## Made against flicker and shimmer
+
+Long simulated hair that lies on shoulders and clothes tends to flicker and shimmer, most visibly in calm shots: a dialogue, a close-up, slow
+breathing. This solver is built to prevent that at its source, instead of smoothing it afterwards:
+
+- The hair is drawn in the same frame it was solved in, not one frame behind the head
+- Contact with clothes fades in and out and is averaged over the cloth around the hair. A strand does not jump from one triangle to the next
+- The result does not depend on the order in which the graphics card works: the same input gives the same hair
+- The number of simulated guides does not change when the camera moves
+- The time steps always cover the frame exactly, so an uneven frame rate does not make the hair tremble
 
 ## Features
 
